@@ -1,0 +1,7 @@
+NXST_FLOW reply (xid=0x4):
+ cookie=0x0, duration=6.087s, table=0, n_packets=1, n_bytes=98, idle_timeout=60, hard_timeout=180, idle_age=6, priority=65535,icmp,in_port=1,vlan_tci=0x0000,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.1,nw_dst=10.0.0.2,nw_tos=0,icmp_type=8,icmp_code=0 actions=output:2
+ cookie=0x0, duration=6.085s, table=0, n_packets=1, n_bytes=98, idle_timeout=60, hard_timeout=180, idle_age=6, priority=65535,icmp,in_port=2,vlan_tci=0x0000,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.2,nw_dst=10.0.0.1,nw_tos=0,icmp_type=0,icmp_code=0 actions=output:1
+ cookie=0x0, duration=5.080s, table=0, n_packets=248086, n_bytes=10956691444, idle_timeout=60, hard_timeout=180, idle_age=2, priority=65535,tcp,in_port=1,vlan_tci=0x0000,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:02,nw_src=10.0.0.1,nw_dst=10.0.0.2,nw_tos=0,tp_src=35576,tp_dst=5001 actions=output:2
+ cookie=0x0, duration=5.071s, table=0, n_packets=156141, n_bytes=10305354, idle_timeout=60, hard_timeout=180, idle_age=2, priority=65535,tcp,in_port=2,vlan_tci=0x0000,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:01,nw_src=10.0.0.2,nw_dst=10.0.0.1,nw_tos=0,tp_src=5001,tp_dst=35576 actions=output:1
+ cookie=0x0, duration=9.014s, table=0, n_packets=4, n_bytes=168, idle_age=1, priority=200,arp actions=CONTROLLER:65535
+ cookie=0x0, duration=9.014s, table=0, n_packets=4, n_bytes=344, idle_age=5, priority=50,ip actions=CONTROLLER:65535
