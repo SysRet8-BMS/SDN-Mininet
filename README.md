@@ -87,7 +87,9 @@ sudo ovs-ofctl dump-flows s1
 Execution logs and captured outputs should be stored under `artifacts/`. A validated run should include:
 
 - Controller log showing ARP learning and ARP reply generation
-- Mininet ping or `arping` output for both scenarios
+- `ping` output for the learned-host scenario
+- `iperf` output for a basic host-to-host throughput check
+- `arping` output for the unknown-target scenario
 - `ovs-ofctl dump-flows s1` output showing the installed flow entries
 
 Because Mininet and Open vSwitch require root privileges, the live validation commands must be executed from a privileged shell on the target machine.
